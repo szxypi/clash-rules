@@ -19,7 +19,7 @@ Only personal overrides, custom desktop processes, and unlisted domains stay in 
 | `rules/download.yaml` | Large download / package CDN override | `Download` |
 | `rules/proxy-manual.yaml` | Manual proxy overrides, DoH IPs, and DNS leak-test domains | `🚀手动选择` |
 | `rules/direct-apps.yaml` | Custom direct desktop apps and API relay edge routes | `DIRECT` |
-| `rules/ai-relays.yaml` | Public AI API relay domains not in upstream lists | `AI-PROXY` |
+| `rules/ai-relays.yaml` | Public AI API relay domains not in upstream lists | `Claude` |
 
 ## Evaluation Order
 
