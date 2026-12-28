@@ -1,24 +1,4 @@
 payload:
-  # Remote desktop tools
-  - PROCESS-PATH-REGEX,(?i)\\ToDesk\\
-  - PROCESS-NAME,ToDesk.exe
-  - PROCESS-NAME,ToDesk
-  - PROCESS-NAME,zagent.exe
-  - PROCESS-NAME,todesk-mcp.exe
-  - PROCESS-NAME,CoreToolsMgrHelper.exe
-  - DOMAIN-SUFFIX,todesk.com
-  - DOMAIN-SUFFIX,todeskai.com
-  - PROCESS-PATH-REGEX,(?i)\\RustDesk\\
-  - PROCESS-NAME,rustdesk.exe
-  - DOMAIN-SUFFIX,rustdesk.com
-  - PROCESS-NAME,GameViewer
-  - PROCESS-NAME,GameViewer.exe
-
-  # Mesh VPN GUI processes (core Tailscale processes/domains covered by upstream)
-  - PROCESS-NAME,tailscale-ipn.exe
-  - PROCESS-NAME,easytier-gui.exe
-  - PROCESS-NAME,easytier-core.exe
-
   # Domestic desktop apps
   - PROCESS-NAME,DingTalkGov
   - PROCESS-NAME,DingTalkGov.exe

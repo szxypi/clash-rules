@@ -1,0 +1,53 @@
+payload:
+  # ToDesk remote desktop
+  - PROCESS-PATH-REGEX,(?i)\\ToDesk\\
+  - PROCESS-NAME,ToDesk.exe
+  - PROCESS-NAME,ToDesk
+  - PROCESS-NAME,ToDesk_Service.exe
+  - PROCESS-NAME,ToDesk_Session.exe
+  - PROCESS-NAME,ToDesk_Desktop.exe
+  - PROCESS-NAME,zagent.exe
+  - PROCESS-NAME,todesk-mcp.exe
+  - PROCESS-NAME,CoreToolsMgrHelper.exe
+  - DOMAIN-SUFFIX,todesk.com
+  - DOMAIN-SUFFIX,todeskai.com
+  - DOMAIN-SUFFIX,todesk.cn
+
+  # RustDesk remote desktop (including rustdesk-rs)
+  - PROCESS-PATH-REGEX,(?i)\\RustDesk\\
+  - PROCESS-NAME,rustdesk.exe
+  - PROCESS-NAME,rustdesk
+  - PROCESS-NAME,rustdesk-rs.exe
+  - PROCESS-NAME,rustdesk-rs
+  - DOMAIN-SUFFIX,rustdesk.com
+
+  # GameViewer remote desktop
+  - PROCESS-NAME,GameViewer
+  - PROCESS-NAME,GameViewer.exe
+  - DOMAIN-SUFFIX,gameviewer.com
+
+  # Tailscale (daemons + control/DERP only; web/pkgs remain in proxy/download groups)
+  - PROCESS-NAME,tailscale
+  - PROCESS-NAME,tailscale.exe
+  - PROCESS-NAME,tailscaled
+  - PROCESS-NAME,tailscaled.exe
+  - PROCESS-NAME,Tailscale
+  - PROCESS-NAME,Tailscale.exe
+  - PROCESS-NAME,tailscale-ipn.exe
+  - DOMAIN-REGEX,^(controlplane|login|log|derp\d*[a-z]?)\.tailscale\.com$
+  - DOMAIN-SUFFIX,tailscale.io
+  - DOMAIN-SUFFIX,ts.net
+
+  # EasyTier mesh VPN
+  - PROCESS-NAME,easytier.exe
+  - PROCESS-NAME,easytier-core.exe
+  - PROCESS-NAME,easytier-gui.exe
+  - PROCESS-NAME,easytier-cli.exe
+
+  # ZeroTier mesh VPN
+  - PROCESS-NAME,zerotier-one
+  - PROCESS-NAME,zerotier-one.exe
+  - PROCESS-NAME,zerotier-one_x64.exe
+  - PROCESS-NAME,zerotier-desktop-ui.exe
+  - DOMAIN-SUFFIX,zerotier.com
+  - DOMAIN-SUFFIX,zerotier.net
