@@ -1,0 +1,26 @@
+payload:
+  # Tailscale web pages (control/DERP stay direct via direct-apps)
+  - DOMAIN,tailscale.com
+  - DOMAIN,www.tailscale.com
+
+  # Google APIs and developer tools
+  - DOMAIN-SUFFIX,googleapis.com
+  - DOMAIN-SUFFIX,augmentcode.com
+  - PROCESS-NAME,language_server.exe
+  - PROCESS-NAME,language_server_windows
+  - PROCESS-NAME,Antigravity.exe
+  - PROCESS-NAME,Antigravity IDE.exe
+
+  # Public DoH upstreams (avoid falling into direct rules when respect-rules is enabled)
+  - IP-CIDR,1.1.1.1/32,no-resolve
+  - IP-CIDR,1.0.0.1/32,no-resolve
+  - IP-CIDR,8.8.8.8/32,no-resolve
+  - IP-CIDR,8.8.4.4/32,no-resolve
+
+  # DNS leak-test domains
+  - DOMAIN-SUFFIX,browserleaks.com
+  - DOMAIN-SUFFIX,whoami.akamai.net
+  - DOMAIN-SUFFIX,dnsleaktest.com
+  - DOMAIN-SUFFIX,bash.ws
+  - DOMAIN-SUFFIX,ipleak.net
+  - DOMAIN-SUFFIX,dnscheck.tools

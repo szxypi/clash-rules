@@ -1,0 +1,54 @@
+payload:
+  # Remote desktop tools
+  - PROCESS-PATH-REGEX,(?i)\\ToDesk\\
+  - PROCESS-NAME,ToDesk.exe
+  - PROCESS-NAME,ToDesk
+  - PROCESS-NAME,zagent.exe
+  - PROCESS-NAME,todesk-mcp.exe
+  - PROCESS-NAME,CoreToolsMgrHelper.exe
+  - DOMAIN-SUFFIX,todesk.com
+  - DOMAIN-SUFFIX,todeskai.com
+  - PROCESS-PATH-REGEX,(?i)\\RustDesk\\
+  - PROCESS-NAME,rustdesk.exe
+  - DOMAIN-SUFFIX,rustdesk.com
+  - PROCESS-NAME,GameViewer
+  - PROCESS-NAME,GameViewer.exe
+
+  # Mesh VPN clients and control/DERP domains
+  - PROCESS-NAME,Tailscale
+  - PROCESS-NAME,tailscaled.exe
+  - PROCESS-NAME,tailscale-ipn.exe
+  - PROCESS-NAME,easytier-gui.exe
+  - PROCESS-NAME,easytier-core.exe
+  - DOMAIN-SUFFIX,tailscale.com
+  - DOMAIN-SUFFIX,tailscale.io
+  - DOMAIN-SUFFIX,ts.net
+
+  # Domestic desktop apps
+  - PROCESS-NAME,DingTalkGov
+  - PROCESS-NAME,DingTalkGov.exe
+  - PROCESS-NAME,DingTalk.exe
+  - PROCESS-NAME,DingTalk
+  - PROCESS-NAME,QQ
+  - PROCESS-NAME,QQ.exe
+  - PROCESS-NAME,WeChat
+  - PROCESS-NAME,WeChat.exe
+  - PROCESS-NAME,Weixin.exe
+  - PROCESS-NAME,Weixin
+  - PROCESS-NAME,wps.exe
+  - PROCESS-NAME,wps
+  - PROCESS-NAME,wpscloudsvr.exe
+  - PROCESS-NAME,synology-note-station.exe
+  - PROCESS-NAME,360se.exe
+  - PROCESS-NAME,360se
+  - PROCESS-NAME,360chromex.exe
+  - PROCESS-NAME,360chromex
+  - PROCESS-NAME,crashpad_handler.exe
+  - PROCESS-NAME,promecefpluginhost.exe
+
+  # Direct web services and API relay edge routes
+  - DOMAIN-SUFFIX,apphot.cc
+  - DOMAIN-SUFFIX,workbuddy.ai
+  - DOMAIN,edgeone.route.reclaude.ai
+  - DOMAIN,cf.api.fan
+  - DOMAIN,slb-v1.api.fan

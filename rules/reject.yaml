@@ -1,0 +1,4 @@
+payload:
+  # Telemetry and unwanted endpoints
+  - DOMAIN,play.googleapis.com
+  - DOMAIN-SUFFIX,mousegesturesapi.com

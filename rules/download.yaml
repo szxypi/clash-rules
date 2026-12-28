@@ -1,0 +1,9 @@
+payload:
+  # Package managers and large download endpoints
+  - DOMAIN,pkgs.tailscale.com
+  - DOMAIN,dl.google.com
+  - DOMAIN,cdn.winget.microsoft.com
+  - DOMAIN,gh-proxy.com
+  - DOMAIN,dl.reclaude.ai
+  - DOMAIN-KEYWORD,download
+  - PROCESS-NAME,winget.exe

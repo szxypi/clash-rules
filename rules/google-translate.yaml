@@ -1,0 +1,8 @@
+payload:
+  # Chrome built-in translation (prefer low-latency nearby nodes)
+  - DOMAIN,translate.googleapis.com
+  - DOMAIN,translate-pa.googleapis.com
+  - DOMAIN,translate.google.com
+  - DOMAIN,translate.google.com.hk
+  - DOMAIN-SUFFIX,translate.goog
+  - DOMAIN,www.gstatic.com
