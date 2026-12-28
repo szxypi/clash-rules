@@ -1,0 +1,5 @@
+payload:
+  # Public AI API relays not covered by upstream rule-sets
+  - DOMAIN-SUFFIX,recode.cat
+  - DOMAIN-SUFFIX,apikey.fan
+  - DOMAIN-SUFFIX,reclaude.ai

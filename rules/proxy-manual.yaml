@@ -1,14 +1,12 @@
 payload:
-  # Tailscale web pages (control/DERP stay direct via direct-apps)
+  # Tailscale web pages (control/DERP stay direct via MetaCubeX tailscale.mrs)
   - DOMAIN,tailscale.com
   - DOMAIN,www.tailscale.com
 
-  # Google APIs and developer tools
+  # Google APIs and IDE backend processes not in upstream lists
   - DOMAIN-SUFFIX,googleapis.com
-  - DOMAIN-SUFFIX,augmentcode.com
   - PROCESS-NAME,language_server.exe
   - PROCESS-NAME,language_server_windows
-  - PROCESS-NAME,Antigravity.exe
   - PROCESS-NAME,Antigravity IDE.exe
 
   # Public DoH upstreams (avoid falling into direct rules when respect-rules is enabled)

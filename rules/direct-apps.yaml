@@ -14,15 +14,10 @@ payload:
   - PROCESS-NAME,GameViewer
   - PROCESS-NAME,GameViewer.exe
 
-  # Mesh VPN clients and control/DERP domains
-  - PROCESS-NAME,Tailscale
-  - PROCESS-NAME,tailscaled.exe
+  # Mesh VPN GUI processes (core Tailscale processes/domains covered by upstream)
   - PROCESS-NAME,tailscale-ipn.exe
   - PROCESS-NAME,easytier-gui.exe
   - PROCESS-NAME,easytier-core.exe
-  - DOMAIN-SUFFIX,tailscale.com
-  - DOMAIN-SUFFIX,tailscale.io
-  - DOMAIN-SUFFIX,ts.net
 
   # Domestic desktop apps
   - PROCESS-NAME,DingTalkGov
